@@ -1,0 +1,5 @@
+[
+ {"id":"menu.resume","en":"Resume","tr":"Devam et"},
+ {"id":"npc.welcome","en":"Welcome back, {player}!","tr":"Tekrar hoş geldin, {player}!"},
+ {"id":"inventory.keys","en":"Keys: %d","tr":"Anahtar sayısı: %d"}
+]
